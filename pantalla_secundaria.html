@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary": "#003354", "secondary": "#ffdb9d", "on-tertiary-fixed": "#002113", "outline-variant": "#3f4852", "tertiary-fixed-dim": "#4edea3", "on-secondary-fixed-variant": "#5e4200", "error": "#ffb4ab", "surface-tint": "#98cbff", "on-error": "#690005", "tertiary-container": "#00b27b", "on-secondary": "#412d00", "tertiary-fixed": "#6ffbbe", "background": "#0d1321", "on-secondary-container": "#6b4b00", "inverse-on-surface": "#2a303f", "outline": "#88919d", "on-tertiary": "#003824", "surface-container-high": "#242a39", "surface": "#0d1321", "on-primary-fixed": "#001d33", "primary": "#98cbff", "inverse-surface": "#dde2f6", "on-secondary-fixed": "#271900", "secondary-fixed": "#ffdea8", "primary-container": "#00a3ff", "on-error-container": "#ffdad6", "on-surface": "#dde2f6", "primary-fixed-dim": "#98cbff", "on-background": "#dde2f6", "primary-fixed": "#cfe5ff", "surface-container-low": "#151b29", "secondary-container": "#feb700", "surface-dim": "#0d1321", "on-tertiary-container": "#003c27", "inverse-primary": "#00629d", "surface-container": "#191f2e", "surface-container-highest": "#2f3544", "secondary-fixed-dim": "#ffba20", "on-surface-variant": "#bec7d4", "on-primary-fixed-variant": "#004a77", "on-primary-container": "#00375a", "surface-bright": "#333948", "surface-variant": "#2f3544", "tertiary": "#4edea3", "on-tertiary-fixed-variant": "#005236", "surface-container-lowest": "#080e1c", "error-container": "#93000a" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "gutter-sm": "0.75rem", "space-sm": "0.5rem", "gutter": "1rem", "space-xs": "0.25rem", "space-xl": "2.5rem", "margin": "1rem", "margin-md": "1.5rem", "space-lg": "1.5rem" }, "fontFamily": { "label-lg": ["Space Grotesk"], "body-sm": ["Manrope"], "body-md": ["Manrope"], "label-sm": ["Space Grotesk"], "headline-xl-mobile": ["Space Grotesk"], "body-lg": ["Manrope"], "headline-lg": ["Space Grotesk"], "headline-xl": ["Space Grotesk"], "label-md": ["Space Grotesk"], "headline-lg-mobile": ["Space Grotesk"], "headline-md": ["Space Grotesk"], "headline-sm": ["Space Grotesk"] }, "fontSize": { "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.04em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "700" }], "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }], "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-sm": ["16px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "600" }] } } } }</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#0d1321;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.25)]"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[20px]">sports_soccer</span><h1 class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface">Perfil</h1></div><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full px-gutter space-y-space-lg pb-space-xl">
+<!-- 1. Header de Usuario -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex flex-col min-w-0 pr-space-sm">
+<div class="flex items-center gap-space-xs">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">Hola, Carlos</h2>
+<span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div class="flex items-center gap-space-xs mt-0.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-2xl bg-secondary-container/20 text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+          Coleccionista Oficial AFA
+        </span>
+</div>
+</div>
+<div class="relative shrink-0">
+<div class="w-14 h-14 rounded-2xl overflow-hidden bg-surface-container-high shadow-md">
+<img class="w-full h-full object-cover" data-alt="Close up portrait photograph of an Argentine football enthusiast man in his early thirties with dark short hair, styled against deep nocturnal stadium floodlights ambiance, warm cinematic blue tint and gold reflections, sharp studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsrxU5Cn1UT56Zgctn_g7e8fajrE7eiYuZW-1QF-oGpmAPKG5M4nNnqXBy7MhB5PCQhLuMIo9vaXrwEx9zR9dl1RC-huNkUks3kvVGBrk8IJub4LFTdzL1VfvBq8ErGIrFGdor568QsOGQEV02JTLoUjqyGip43a9xx4YEPyAAbFC0Ez_520GIUJXuRiyiQK6g6Tg_l1TBtobmZUsQQzqjXsifU4SCbXqJw3RWb_M"/>
+</div>
+<span class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-tertiary-container shadow-sm"></span>
+</div>
+</div>
+<!-- 2. Información Personal -->
+<section class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between px-space-xs mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[15px]">badge</span>
+        Información Personal
+      </span>
+<button class="font-label-sm text-label-sm text-primary hover:text-primary-fixed transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">edit</span>
+        Editar información
+      </button>
+</div>
+<div class="bg-surface-container rounded-2xl p-space-md shadow-md">
+<div class="grid grid-cols-2 gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Nombre completo</span>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Carlos Benítez</p>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Nivel de cuenta</span>
+<span class="inline-flex items-center gap-1 text-secondary font-label-md text-label-md mt-0.5 font-bold">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+            Nivel 3 Pro
+          </span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Talles preferidos</span>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="px-2 py-0.5 rounded-2xl bg-surface-container-highest text-on-surface font-label-md text-label-md">L</span>
+<span class="px-2 py-0.5 rounded-2xl bg-surface-container-highest text-on-surface font-label-md text-label-md">XL</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Dorsal icónico</span>
+<div class="flex items-center gap-1 mt-1 text-primary">
+<span class="font-headline-sm text-headline-sm font-bold tracking-widest bg-primary/10 px-2 py-0.5 rounded-2xl"># 10</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Información de Contacto -->
+<section class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between px-space-xs mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[15px]">contact_mail</span>
+        Información de Contacto &amp; Pagos
+      </span>
+<button class="font-label-sm text-label-sm text-primary hover:text-primary-fixed transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">tune</span>
+        Ajustes
+      </button>
+</div>
+<div class="bg-surface-container rounded-2xl p-space-md shadow-md space-y-space-sm">
+<div class="flex items-start gap-space-sm pb-space-sm">
+<div class="w-9 h-9 rounded-2xl bg-surface-container-highest flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[18px]">alternate_email</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Correo Electrónico</span>
+<span class="font-body-md text-body-md text-on-surface truncate">carlos.benitez@email.com</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm pb-space-sm">
+<div class="w-9 h-9 rounded-2xl bg-surface-container-highest flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[18px]">call</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Teléfono Móvil</span>
+<span class="font-body-md text-body-md text-on-surface">+54 11 4589-2041</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm pb-space-sm">
+<div class="w-9 h-9 rounded-2xl bg-surface-container-highest flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Dirección de Envío Principal</span>
+<span class="font-body-md text-body-md text-on-surface">Av. Corrientes 1420, Piso 4B</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">CABA, CP 1043 - Argentina</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm pt-space-xs">
+<div class="w-9 h-9 rounded-2xl bg-surface-container-highest flex items-center justify-center shrink-0 text-secondary">
+<span class="material-symbols-outlined text-[18px]">credit_card</span>
+</div>
+<div class="flex flex-col min-w-0 w-full">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Métodos Vinculados</span>
+<div class="flex flex-wrap gap-1.5 mt-1.5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-2xl bg-surface-container-high text-on-surface font-body-sm text-body-sm">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+              Mercado Pago
+            </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-2xl bg-surface-container-high text-on-surface font-body-sm text-body-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+              Visa •••• 4821
+            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Botón de Acción Rápida: Agregar o Eliminar Equipo -->
+<button class="w-full h-13 py-3 px-space-md rounded-2xl bg-primary-container text-on-primary font-label-lg text-label-lg uppercase tracking-wider flex items-center justify-center gap-space-xs shadow-lg active:scale-[0.98] transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+    Agregar o eliminar equipo de interés
+  </button>
+<!-- 5. Equipos de Interés -->
+<section class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between px-space-xs mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[15px]" style="font-variation-settings: 'FILL' 1;">shield</span>
+        Equipos en Seguimiento (4)
+      </span>
+<span class="font-label-sm text-label-sm text-primary">Alertas de stock activas</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Argentina -->
+<div class="bg-surface-container rounded-2xl p-space-sm flex flex-col justify-between relative shadow-sm">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-2xl bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[22px]">public</span>
+</div>
+<button aria-label="Eliminar Selección Argentina" class="w-7 h-7 rounded-2xl bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-error transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<div class="mt-space-sm">
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm">
+<span>★★★</span>
+<span class="text-[10px]">AFA</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">Argentina</p>
+<span class="inline-block mt-1 font-label-sm text-label-sm px-2 py-0.5 rounded-2xl bg-primary-container/15 text-primary">
+            +5 camisetas
+          </span>
+</div>
+</div>
+<!-- Boca Juniors -->
+<div class="bg-surface-container rounded-2xl p-space-sm flex flex-col justify-between relative shadow-sm">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-2xl bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-[22px]">sports_soccer</span>
+</div>
+<button aria-label="Eliminar Boca Juniors" class="w-7 h-7 rounded-2xl bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-error transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<div class="mt-space-sm">
+<span class="font-label-sm text-label-sm text-secondary font-bold">XENEIZE</span>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">Boca Juniors</p>
+<span class="inline-block mt-1 font-label-sm text-label-sm px-2 py-0.5 rounded-2xl bg-primary-container/15 text-primary">
+            +3 novedades
+          </span>
+</div>
+</div>
+<!-- Rosario Central -->
+<div class="bg-surface-container rounded-2xl p-space-sm flex flex-col justify-between relative shadow-sm">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-2xl bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-[22px]">military_tech</span>
+</div>
+<button aria-label="Eliminar Rosario Central" class="w-7 h-7 rounded-2xl bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-error transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<div class="mt-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant">CANALLA</span>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">R. Central</p>
+<span class="inline-block mt-1 font-label-sm text-label-sm px-2 py-0.5 rounded-2xl bg-surface-container-highest text-on-surface-variant">
+            1 edición retro
+          </span>
+</div>
+</div>
+<!-- Racing Club -->
+<div class="bg-surface-container rounded-2xl p-space-sm flex flex-col justify-between relative shadow-sm">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-2xl bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[22px]">flag</span>
+</div>
+<button aria-label="Eliminar Racing Club" class="w-7 h-7 rounded-2xl bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-error transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<div class="mt-space-sm">
+<span class="font-label-sm text-label-sm text-primary font-bold">LA ACADEMIA</span>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">Racing Club</p>
+<span class="inline-block mt-1 font-label-sm text-label-sm px-2 py-0.5 rounded-2xl bg-primary-container/15 text-primary">
+            +2 camisetas
+          </span>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Listado de Compras Efectuadas -->
+<section class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between px-space-xs mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[15px]">inventory_2</span>
+        Historial de Compras (3 pedidos)
+      </span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Total: $291.999 ARS</span>
+</div>
+<!-- Pedido 1: Argentina 2024 -->
+<article class="bg-surface-container rounded-2xl p-space-md shadow-md flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-on-surface-variant bg-surface-container-highest px-2 py-0.5 rounded-2xl tracking-wider">
+          #DOR-8492
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-2xl bg-tertiary-container/20 text-tertiary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+          Entregado
+        </span>
+</div>
+<div class="flex gap-space-sm items-center">
+<div class="w-16 h-16 rounded-2xl overflow-hidden bg-surface-container-high shrink-0">
+<img class="w-full h-full object-cover" data-alt="Official Argentina 2024 national football team home jersey with three golden stars embroidery and Messi number ten in pure atmospheric sports studio lighting on dark velvet slate background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0CeGsPCXgwJBIUSr-oVwyw7J8kRz4kTGxDCNLfWx2BySmNqGiKd-4RqrufMUuNXRKxofXUnsmzemZ7POuaq6bNhVr9AA21t133HDwyzI3vlP7dggtIxblX9Z8ol2qYwN8yARdCkH5LTREwCQqA9q8eONhjbVjaDjAnFjX3Ta8CSpAvT1zwFiIx3wU0L638n1q-U7qDGopFeoasr6h0n7fLwtgQgYMS7hQs1NAs2s"/>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold truncate">Camiseta Titular Argentina 2024</p>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dorsal Messi 10 • Talle L</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold mt-0.5">$123.499 ARS</span>
+</div>
+</div>
+<div class="pt-space-xs flex items-center justify-between text-body-sm text-on-surface-variant">
+<span>Comprado: 14 Mayo 2024</span>
+<button class="px-3 py-1.5 rounded-2xl bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-sm text-label-sm tracking-wide transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">receipt_long</span>
+          Comprobante
+        </button>
+</div>
+</article>
+<!-- Pedido 2: Boca Retro 2000 -->
+<article class="bg-surface-container rounded-2xl p-space-md shadow-md flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-on-surface-variant bg-surface-container-highest px-2 py-0.5 rounded-2xl tracking-wider">
+          #DOR-7104
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-2xl bg-primary-container/20 text-primary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[12px] animate-pulse">local_shipping</span>
+          En camino
+        </span>
+</div>
+<div class="flex gap-space-sm items-center">
+<div class="w-16 h-16 rounded-2xl overflow-hidden bg-surface-container-high shrink-0">
+<img class="w-full h-full object-cover" data-alt="Vintage Boca Juniors football jersey from the 2000 Tokyo Intercontinental Cup victory, classic blue and bright yellow chest stripe, authentic retro texture with Riquelme number 10, dramatic dark background with subtle cyan lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcwi-UQWdNltwRFp1XaDPgi5-PU_VmAlRTSIeDCrDJtCQKwi3ITJMahsxxu80Ni-cRT3KLuzcDooigFxcrZvnjmR5f8lIcXFMSma30Z7KDCXUc5-bYFDVHoROazfq-U-K9nNmHOjHn1qiZhhlg7Psmi7NmFcQsCetTpPnwoZmBmNqKhgJkmTDutstndco5Jr9G3srlTDBkkfpaoK6HFwdLmXlU2RFi4lFvNMr1yYI"/>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold truncate">Boca Juniors Retro Intercontinental 2000</p>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dorsal Riquelme 10 • Talle M</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold mt-0.5">$76.000 ARS</span>
+</div>
+</div>
+<div class="pt-space-xs flex items-center justify-between text-body-sm text-on-surface-variant">
+<span class="text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+          Llega mañana
+        </span>
+<button class="px-3 py-1.5 rounded-2xl bg-primary-container text-on-primary font-label-sm text-label-sm tracking-wide transition-colors flex items-center gap-1 font-bold" type="button">
+<span class="material-symbols-outlined text-[14px]">explore</span>
+          Rastrear envío
+        </button>
+</div>
+</article>
+<!-- Pedido 3: River Retro Libertadores 96 -->
+<article class="bg-surface-container rounded-2xl p-space-md shadow-md flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-on-surface-variant bg-surface-container-highest px-2 py-0.5 rounded-2xl tracking-wider">
+          #DOR-6531
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-2xl bg-tertiary-container/20 text-tertiary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+          Entregado
+        </span>
+</div>
+<div class="flex gap-space-sm items-center">
+<div class="w-16 h-16 rounded-2xl overflow-hidden bg-surface-container-high shrink-0">
+<img class="w-full h-full object-cover" data-alt="Classic River Plate 1996 Copa Libertadores champions vintage soccer jersey, diagonal red sash over white textured athletic fabric, historical museum quality collector presentation under soft dark stadium lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlz3lrS1BolHs4eYijKr9-c0d9s1JX2t_RDnfqAx1arFr9s_GDfSi02OZfSHtKhiM2d2VFkYFu1-HynMLXblBK5fYB_br4EB7133pKsIbG7Xcw2kdwhY9UrXVj2eTcLFOIZ0rmfz73DLOyhxM49dhm11KT-lQfl90TTAA4aiA7L5q-gbKihm7wG-vfvGgy8xlEsU5ITljOrLZuENI5O2dBg-OWJMhalIqiCLr4pMA"/>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold truncate">River Plate Libertadores '96 Retro</p>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Edición Conmebol Campeón • Talle L</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold mt-0.5">$92.500 ARS</span>
+</div>
+</div>
+<div class="pt-space-xs flex items-center justify-between text-body-sm text-on-surface-variant">
+<span>Comprado: 02 Enero 2024</span>
+<button class="px-3 py-1.5 rounded-2xl bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-sm text-label-sm tracking-wide transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">replay</span>
+          Repetir pedido
+        </button>
+</div>
+</article>
+</section>
+<!-- Footer Informativo para el Coleccionista -->
+<div class="bg-surface-container-low rounded-2xl p-space-md flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-2xl bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">security</span>
+</div>
+<div class="flex flex-col min-w-0">
+<p class="font-label-md text-label-md text-on-surface font-bold">Garantía de Autenticidad 100%</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Todas tus piezas cuentan con certificado digital de utilería y procedencia.</p>
+</div>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-1px_12px_rgba(0,0,0,0.3)]" data-active-classes="text-primary font-bold"><div class="flex items-center justify-around h-16 px-gutter"><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="principal" href="#"><span class="material-symbols-outlined text-[24px]">stadium</span><span class="font-label-sm text-label-sm uppercase mt-1">Principal</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] transition-colors text-primary font-bold" data-path="perfil" href="#"><span class="material-symbols-outlined text-[24px]">account_circle</span><span class="font-label-sm text-label-sm uppercase mt-1">Perfil</span></a></div></nav></body></html>
